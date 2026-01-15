@@ -1,0 +1,23 @@
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://customer.com/customer"
+           xmlns="http://customer.com/customer"
+           elementFormDefault="qualified">
+    <xs:element name="getCustomerByIdRequest">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element type="xs:long" name="id"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="getCustomerByIdResponse">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element type="xs:string" name="name"/>
+                <xs:element type="xs:string" name="mobile"/>
+                <xs:element type="xs:string" name="bank_account"/>
+                <xs:element type="xs:string" name="email"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+</xs:schema>
